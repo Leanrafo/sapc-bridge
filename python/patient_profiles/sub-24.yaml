@@ -1,0 +1,17 @@
+subject: sub-24
+paralysis_side: right
+regime: ERS-like
+best_mode: SAPC
+best_band: mu
+weights:
+  imagery: 0.2
+  post: 0.8
+threshold: 0.7
+confidence:
+  regime: high
+  best_mode: high
+notes:
+- Threshold 0.70 is a runtime placeholder for future adaptive control.
+source:
+  csv: /Users/leanrafo/Desktop/sapc_cohort_exploratory_49.csv
+  generated_at: '2026-04-22T17:00:39+00:00'

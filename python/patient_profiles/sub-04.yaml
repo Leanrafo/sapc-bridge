@@ -1,0 +1,17 @@
+subject: sub-04
+paralysis_side: right
+regime: ERD-like
+best_mode: CZ
+best_band: mu
+weights:
+  imagery: 1.0
+  post: 0.0
+threshold: 0.7
+confidence:
+  regime: high
+  best_mode: low
+notes:
+- Threshold 0.70 is a runtime placeholder for future adaptive control.
+source:
+  csv: /Users/leanrafo/Desktop/sapc_cohort_exploratory_49.csv
+  generated_at: '2026-04-22T17:00:39+00:00'

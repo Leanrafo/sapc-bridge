@@ -1,0 +1,1134 @@
+[
+  {
+    "subject": "sub-01",
+    "paralysis_side": "right",
+    "regime": "ERD-like",
+    "best_mode": "CZ",
+    "best_band": "beta",
+    "weights": {
+      "imagery": 1.0,
+      "post": 0.0
+    },
+    "threshold": 0.7,
+    "confidence": {
+      "regime": "high",
+      "best_mode": "medium"
+    },
+    "notes": [
+      "Threshold 0.70 is a runtime placeholder for future adaptive control."
+    ],
+    "source": {
+      "csv": "/Users/leanrafo/Desktop/sapc_cohort_exploratory_49.csv",
+      "generated_at": "2026-04-22T17:00:39+00:00"
+    }
+  },
+  {
+    "subject": "sub-02",
+    "paralysis_side": "left",
+    "regime": "Mixed",
+    "best_mode": "SAPC",
+    "best_band": "beta",
+    "weights": {
+      "imagery": 0.667,
+      "post": 0.333
+    },
+    "threshold": 0.7,
+    "confidence": {
+      "regime": "medium",
+      "best_mode": "high"
+    },
+    "notes": [
+      "Threshold 0.70 is a runtime placeholder for future adaptive control."
+    ],
+    "source": {
+      "csv": "/Users/leanrafo/Desktop/sapc_cohort_exploratory_49.csv",
+      "generated_at": "2026-04-22T17:00:39+00:00"
+    }
+  },
+  {
+    "subject": "sub-03",
+    "paralysis_side": "left",
+    "regime": "Mixed",
+    "best_mode": "SAPC",
+    "best_band": "beta",
+    "weights": {
+      "imagery": 1.0,
+      "post": 0.0
+    },
+    "threshold": 0.7,
+    "confidence": {
+      "regime": "high",
+      "best_mode": "low"
+    },
+    "notes": [
+      "Threshold 0.70 is a runtime placeholder for future adaptive control."
+    ],
+    "source": {
+      "csv": "/Users/leanrafo/Desktop/sapc_cohort_exploratory_49.csv",
+      "generated_at": "2026-04-22T17:00:39+00:00"
+    }
+  },
+  {
+    "subject": "sub-04",
+    "paralysis_side": "right",
+    "regime": "ERD-like",
+    "best_mode": "CZ",
+    "best_band": "mu",
+    "weights": {
+      "imagery": 1.0,
+      "post": 0.0
+    },
+    "threshold": 0.7,
+    "confidence": {
+      "regime": "high",
+      "best_mode": "low"
+    },
+    "notes": [
+      "Threshold 0.70 is a runtime placeholder for future adaptive control."
+    ],
+    "source": {
+      "csv": "/Users/leanrafo/Desktop/sapc_cohort_exploratory_49.csv",
+      "generated_at": "2026-04-22T17:00:39+00:00"
+    }
+  },
+  {
+    "subject": "sub-06",
+    "paralysis_side": "left",
+    "regime": "Mixed",
+    "best_mode": "GLOBAL",
+    "best_band": "beta",
+    "weights": {
+      "imagery": 0.667,
+      "post": 0.333
+    },
+    "threshold": 0.7,
+    "confidence": {
+      "regime": "medium",
+      "best_mode": "medium"
+    },
+    "notes": [
+      "Threshold 0.70 is a runtime placeholder for future adaptive control."
+    ],
+    "source": {
+      "csv": "/Users/leanrafo/Desktop/sapc_cohort_exploratory_49.csv",
+      "generated_at": "2026-04-22T17:00:39+00:00"
+    }
+  },
+  {
+    "subject": "sub-07",
+    "paralysis_side": "right",
+    "regime": "Mixed",
+    "best_mode": "None",
+    "best_band": "unknown",
+    "weights": {
+      "imagery": 0.0,
+      "post": 1.0
+    },
+    "threshold": 0.7,
+    "confidence": {
+      "regime": "high",
+      "best_mode": "low"
+    },
+    "notes": [
+      "No mode exceeded informative separation threshold.",
+      "No clear dominant band identified.",
+      "Threshold 0.70 is a runtime placeholder for future adaptive control."
+    ],
+    "source": {
+      "csv": "/Users/leanrafo/Desktop/sapc_cohort_exploratory_49.csv",
+      "generated_at": "2026-04-22T17:00:39+00:00"
+    }
+  },
+  {
+    "subject": "sub-08",
+    "paralysis_side": "left",
+    "regime": "ERS-like",
+    "best_mode": "CZ",
+    "best_band": "mu",
+    "weights": {
+      "imagery": 0.2,
+      "post": 0.8
+    },
+    "threshold": 0.7,
+    "confidence": {
+      "regime": "high",
+      "best_mode": "low"
+    },
+    "notes": [
+      "Threshold 0.70 is a runtime placeholder for future adaptive control."
+    ],
+    "source": {
+      "csv": "/Users/leanrafo/Desktop/sapc_cohort_exploratory_49.csv",
+      "generated_at": "2026-04-22T17:00:39+00:00"
+    }
+  },
+  {
+    "subject": "sub-09",
+    "paralysis_side": "right",
+    "regime": "ERS-like",
+    "best_mode": "None",
+    "best_band": "unknown",
+    "weights": {
+      "imagery": 0.2,
+      "post": 0.8
+    },
+    "threshold": 0.7,
+    "confidence": {
+      "regime": "high",
+      "best_mode": "low"
+    },
+    "notes": [
+      "No mode exceeded informative separation threshold.",
+      "No clear dominant band identified.",
+      "Threshold 0.70 is a runtime placeholder for future adaptive control."
+    ],
+    "source": {
+      "csv": "/Users/leanrafo/Desktop/sapc_cohort_exploratory_49.csv",
+      "generated_at": "2026-04-22T17:00:39+00:00"
+    }
+  },
+  {
+    "subject": "sub-10",
+    "paralysis_side": "left",
+    "regime": "ERS-like",
+    "best_mode": "None",
+    "best_band": "unknown",
+    "weights": {
+      "imagery": 0.2,
+      "post": 0.8
+    },
+    "threshold": 0.7,
+    "confidence": {
+      "regime": "high",
+      "best_mode": "low"
+    },
+    "notes": [
+      "No mode exceeded informative separation threshold.",
+      "No clear dominant band identified.",
+      "Threshold 0.70 is a runtime placeholder for future adaptive control."
+    ],
+    "source": {
+      "csv": "/Users/leanrafo/Desktop/sapc_cohort_exploratory_49.csv",
+      "generated_at": "2026-04-22T17:00:39+00:00"
+    }
+  },
+  {
+    "subject": "sub-11",
+    "paralysis_side": "left",
+    "regime": "ERS-like",
+    "best_mode": "CZ",
+    "best_band": "mu",
+    "weights": {
+      "imagery": 0.2,
+      "post": 0.8
+    },
+    "threshold": 0.7,
+    "confidence": {
+      "regime": "high",
+      "best_mode": "high"
+    },
+    "notes": [
+      "Threshold 0.70 is a runtime placeholder for future adaptive control."
+    ],
+    "source": {
+      "csv": "/Users/leanrafo/Desktop/sapc_cohort_exploratory_49.csv",
+      "generated_at": "2026-04-22T17:00:39+00:00"
+    }
+  },
+  {
+    "subject": "sub-12",
+    "paralysis_side": "right",
+    "regime": "ERS-like",
+    "best_mode": "None",
+    "best_band": "unknown",
+    "weights": {
+      "imagery": 0.2,
+      "post": 0.8
+    },
+    "threshold": 0.7,
+    "confidence": {
+      "regime": "high",
+      "best_mode": "low"
+    },
+    "notes": [
+      "No mode exceeded informative separation threshold.",
+      "No clear dominant band identified.",
+      "Threshold 0.70 is a runtime placeholder for future adaptive control."
+    ],
+    "source": {
+      "csv": "/Users/leanrafo/Desktop/sapc_cohort_exploratory_49.csv",
+      "generated_at": "2026-04-22T17:00:39+00:00"
+    }
+  },
+  {
+    "subject": "sub-13",
+    "paralysis_side": "right",
+    "regime": "Mixed",
+    "best_mode": "SAPC",
+    "best_band": "beta",
+    "weights": {
+      "imagery": 0.333,
+      "post": 0.667
+    },
+    "threshold": 0.7,
+    "confidence": {
+      "regime": "medium",
+      "best_mode": "high"
+    },
+    "notes": [
+      "Threshold 0.70 is a runtime placeholder for future adaptive control."
+    ],
+    "source": {
+      "csv": "/Users/leanrafo/Desktop/sapc_cohort_exploratory_49.csv",
+      "generated_at": "2026-04-22T17:00:39+00:00"
+    }
+  },
+  {
+    "subject": "sub-14",
+    "paralysis_side": "right",
+    "regime": "Mixed",
+    "best_mode": "CZ",
+    "best_band": "mu",
+    "weights": {
+      "imagery": 0.0,
+      "post": 1.0
+    },
+    "threshold": 0.7,
+    "confidence": {
+      "regime": "high",
+      "best_mode": "high"
+    },
+    "notes": [
+      "Threshold 0.70 is a runtime placeholder for future adaptive control."
+    ],
+    "source": {
+      "csv": "/Users/leanrafo/Desktop/sapc_cohort_exploratory_49.csv",
+      "generated_at": "2026-04-22T17:00:39+00:00"
+    }
+  },
+  {
+    "subject": "sub-15",
+    "paralysis_side": "left",
+    "regime": "ERS-like",
+    "best_mode": "CZ",
+    "best_band": "mu",
+    "weights": {
+      "imagery": 0.2,
+      "post": 0.8
+    },
+    "threshold": 0.7,
+    "confidence": {
+      "regime": "high",
+      "best_mode": "high"
+    },
+    "notes": [
+      "Threshold 0.70 is a runtime placeholder for future adaptive control."
+    ],
+    "source": {
+      "csv": "/Users/leanrafo/Desktop/sapc_cohort_exploratory_49.csv",
+      "generated_at": "2026-04-22T17:00:39+00:00"
+    }
+  },
+  {
+    "subject": "sub-16",
+    "paralysis_side": "right",
+    "regime": "ERD-like",
+    "best_mode": "CZ",
+    "best_band": "mu",
+    "weights": {
+      "imagery": 1.0,
+      "post": 0.0
+    },
+    "threshold": 0.7,
+    "confidence": {
+      "regime": "high",
+      "best_mode": "low"
+    },
+    "notes": [
+      "Threshold 0.70 is a runtime placeholder for future adaptive control."
+    ],
+    "source": {
+      "csv": "/Users/leanrafo/Desktop/sapc_cohort_exploratory_49.csv",
+      "generated_at": "2026-04-22T17:00:39+00:00"
+    }
+  },
+  {
+    "subject": "sub-17",
+    "paralysis_side": "left",
+    "regime": "ERS-like",
+    "best_mode": "GLOBAL",
+    "best_band": "mu",
+    "weights": {
+      "imagery": 0.2,
+      "post": 0.8
+    },
+    "threshold": 0.7,
+    "confidence": {
+      "regime": "high",
+      "best_mode": "high"
+    },
+    "notes": [
+      "Threshold 0.70 is a runtime placeholder for future adaptive control."
+    ],
+    "source": {
+      "csv": "/Users/leanrafo/Desktop/sapc_cohort_exploratory_49.csv",
+      "generated_at": "2026-04-22T17:00:39+00:00"
+    }
+  },
+  {
+    "subject": "sub-18",
+    "paralysis_side": "left",
+    "regime": "Mixed",
+    "best_mode": "SAPC",
+    "best_band": "beta",
+    "weights": {
+      "imagery": 0.333,
+      "post": 0.667
+    },
+    "threshold": 0.7,
+    "confidence": {
+      "regime": "medium",
+      "best_mode": "high"
+    },
+    "notes": [
+      "Threshold 0.70 is a runtime placeholder for future adaptive control."
+    ],
+    "source": {
+      "csv": "/Users/leanrafo/Desktop/sapc_cohort_exploratory_49.csv",
+      "generated_at": "2026-04-22T17:00:39+00:00"
+    }
+  },
+  {
+    "subject": "sub-19",
+    "paralysis_side": "left",
+    "regime": "ERS-like",
+    "best_mode": "None",
+    "best_band": "unknown",
+    "weights": {
+      "imagery": 0.2,
+      "post": 0.8
+    },
+    "threshold": 0.7,
+    "confidence": {
+      "regime": "high",
+      "best_mode": "low"
+    },
+    "notes": [
+      "No mode exceeded informative separation threshold.",
+      "No clear dominant band identified.",
+      "Threshold 0.70 is a runtime placeholder for future adaptive control."
+    ],
+    "source": {
+      "csv": "/Users/leanrafo/Desktop/sapc_cohort_exploratory_49.csv",
+      "generated_at": "2026-04-22T17:00:39+00:00"
+    }
+  },
+  {
+    "subject": "sub-20",
+    "paralysis_side": "right",
+    "regime": "ERS-like",
+    "best_mode": "None",
+    "best_band": "unknown",
+    "weights": {
+      "imagery": 0.2,
+      "post": 0.8
+    },
+    "threshold": 0.7,
+    "confidence": {
+      "regime": "high",
+      "best_mode": "low"
+    },
+    "notes": [
+      "No mode exceeded informative separation threshold.",
+      "No clear dominant band identified.",
+      "Threshold 0.70 is a runtime placeholder for future adaptive control."
+    ],
+    "source": {
+      "csv": "/Users/leanrafo/Desktop/sapc_cohort_exploratory_49.csv",
+      "generated_at": "2026-04-22T17:00:39+00:00"
+    }
+  },
+  {
+    "subject": "sub-21",
+    "paralysis_side": "left",
+    "regime": "ERS-like",
+    "best_mode": "None",
+    "best_band": "unknown",
+    "weights": {
+      "imagery": 0.2,
+      "post": 0.8
+    },
+    "threshold": 0.7,
+    "confidence": {
+      "regime": "high",
+      "best_mode": "low"
+    },
+    "notes": [
+      "No mode exceeded informative separation threshold.",
+      "No clear dominant band identified.",
+      "Threshold 0.70 is a runtime placeholder for future adaptive control."
+    ],
+    "source": {
+      "csv": "/Users/leanrafo/Desktop/sapc_cohort_exploratory_49.csv",
+      "generated_at": "2026-04-22T17:00:39+00:00"
+    }
+  },
+  {
+    "subject": "sub-22",
+    "paralysis_side": "left",
+    "regime": "ERS-like",
+    "best_mode": "SAPC",
+    "best_band": "beta",
+    "weights": {
+      "imagery": 0.2,
+      "post": 0.8
+    },
+    "threshold": 0.7,
+    "confidence": {
+      "regime": "high",
+      "best_mode": "medium"
+    },
+    "notes": [
+      "Threshold 0.70 is a runtime placeholder for future adaptive control."
+    ],
+    "source": {
+      "csv": "/Users/leanrafo/Desktop/sapc_cohort_exploratory_49.csv",
+      "generated_at": "2026-04-22T17:00:39+00:00"
+    }
+  },
+  {
+    "subject": "sub-23",
+    "paralysis_side": "left",
+    "regime": "ERS-like",
+    "best_mode": "None",
+    "best_band": "unknown",
+    "weights": {
+      "imagery": 0.2,
+      "post": 0.8
+    },
+    "threshold": 0.7,
+    "confidence": {
+      "regime": "high",
+      "best_mode": "low"
+    },
+    "notes": [
+      "No mode exceeded informative separation threshold.",
+      "No clear dominant band identified.",
+      "Threshold 0.70 is a runtime placeholder for future adaptive control."
+    ],
+    "source": {
+      "csv": "/Users/leanrafo/Desktop/sapc_cohort_exploratory_49.csv",
+      "generated_at": "2026-04-22T17:00:39+00:00"
+    }
+  },
+  {
+    "subject": "sub-24",
+    "paralysis_side": "right",
+    "regime": "ERS-like",
+    "best_mode": "SAPC",
+    "best_band": "mu",
+    "weights": {
+      "imagery": 0.2,
+      "post": 0.8
+    },
+    "threshold": 0.7,
+    "confidence": {
+      "regime": "high",
+      "best_mode": "high"
+    },
+    "notes": [
+      "Threshold 0.70 is a runtime placeholder for future adaptive control."
+    ],
+    "source": {
+      "csv": "/Users/leanrafo/Desktop/sapc_cohort_exploratory_49.csv",
+      "generated_at": "2026-04-22T17:00:39+00:00"
+    }
+  },
+  {
+    "subject": "sub-25",
+    "paralysis_side": "left",
+    "regime": "Mixed",
+    "best_mode": "SAPC",
+    "best_band": "mu",
+    "weights": {
+      "imagery": 0.333,
+      "post": 0.667
+    },
+    "threshold": 0.7,
+    "confidence": {
+      "regime": "medium",
+      "best_mode": "high"
+    },
+    "notes": [
+      "Threshold 0.70 is a runtime placeholder for future adaptive control."
+    ],
+    "source": {
+      "csv": "/Users/leanrafo/Desktop/sapc_cohort_exploratory_49.csv",
+      "generated_at": "2026-04-22T17:00:39+00:00"
+    }
+  },
+  {
+    "subject": "sub-26",
+    "paralysis_side": "left",
+    "regime": "Mixed",
+    "best_mode": "GLOBAL",
+    "best_band": "mu",
+    "weights": {
+      "imagery": 0.667,
+      "post": 0.333
+    },
+    "threshold": 0.7,
+    "confidence": {
+      "regime": "medium",
+      "best_mode": "medium"
+    },
+    "notes": [
+      "Threshold 0.70 is a runtime placeholder for future adaptive control."
+    ],
+    "source": {
+      "csv": "/Users/leanrafo/Desktop/sapc_cohort_exploratory_49.csv",
+      "generated_at": "2026-04-22T17:00:39+00:00"
+    }
+  },
+  {
+    "subject": "sub-27",
+    "paralysis_side": "right",
+    "regime": "ERS-like",
+    "best_mode": "GLOBAL",
+    "best_band": "mu",
+    "weights": {
+      "imagery": 0.2,
+      "post": 0.8
+    },
+    "threshold": 0.7,
+    "confidence": {
+      "regime": "high",
+      "best_mode": "medium"
+    },
+    "notes": [
+      "Threshold 0.70 is a runtime placeholder for future adaptive control."
+    ],
+    "source": {
+      "csv": "/Users/leanrafo/Desktop/sapc_cohort_exploratory_49.csv",
+      "generated_at": "2026-04-22T17:00:39+00:00"
+    }
+  },
+  {
+    "subject": "sub-28",
+    "paralysis_side": "right",
+    "regime": "ERS-like",
+    "best_mode": "GLOBAL",
+    "best_band": "beta",
+    "weights": {
+      "imagery": 0.2,
+      "post": 0.8
+    },
+    "threshold": 0.7,
+    "confidence": {
+      "regime": "low",
+      "best_mode": "high"
+    },
+    "notes": [
+      "Threshold 0.70 is a runtime placeholder for future adaptive control."
+    ],
+    "source": {
+      "csv": "/Users/leanrafo/Desktop/sapc_cohort_exploratory_49.csv",
+      "generated_at": "2026-04-22T17:00:39+00:00"
+    }
+  },
+  {
+    "subject": "sub-29",
+    "paralysis_side": "right",
+    "regime": "ERS-like",
+    "best_mode": "None",
+    "best_band": "unknown",
+    "weights": {
+      "imagery": 0.2,
+      "post": 0.8
+    },
+    "threshold": 0.7,
+    "confidence": {
+      "regime": "high",
+      "best_mode": "low"
+    },
+    "notes": [
+      "No mode exceeded informative separation threshold.",
+      "No clear dominant band identified.",
+      "Threshold 0.70 is a runtime placeholder for future adaptive control."
+    ],
+    "source": {
+      "csv": "/Users/leanrafo/Desktop/sapc_cohort_exploratory_49.csv",
+      "generated_at": "2026-04-22T17:00:39+00:00"
+    }
+  },
+  {
+    "subject": "sub-30",
+    "paralysis_side": "left",
+    "regime": "ERS-like",
+    "best_mode": "None",
+    "best_band": "unknown",
+    "weights": {
+      "imagery": 0.2,
+      "post": 0.8
+    },
+    "threshold": 0.7,
+    "confidence": {
+      "regime": "high",
+      "best_mode": "low"
+    },
+    "notes": [
+      "No mode exceeded informative separation threshold.",
+      "No clear dominant band identified.",
+      "Threshold 0.70 is a runtime placeholder for future adaptive control."
+    ],
+    "source": {
+      "csv": "/Users/leanrafo/Desktop/sapc_cohort_exploratory_49.csv",
+      "generated_at": "2026-04-22T17:00:39+00:00"
+    }
+  },
+  {
+    "subject": "sub-31",
+    "paralysis_side": "right",
+    "regime": "Mixed",
+    "best_mode": "SAPC",
+    "best_band": "beta",
+    "weights": {
+      "imagery": 0.333,
+      "post": 0.667
+    },
+    "threshold": 0.7,
+    "confidence": {
+      "regime": "medium",
+      "best_mode": "high"
+    },
+    "notes": [
+      "Threshold 0.70 is a runtime placeholder for future adaptive control."
+    ],
+    "source": {
+      "csv": "/Users/leanrafo/Desktop/sapc_cohort_exploratory_49.csv",
+      "generated_at": "2026-04-22T17:00:39+00:00"
+    }
+  },
+  {
+    "subject": "sub-32",
+    "paralysis_side": "right",
+    "regime": "Mixed",
+    "best_mode": "CZ",
+    "best_band": "mu",
+    "weights": {
+      "imagery": 0.0,
+      "post": 1.0
+    },
+    "threshold": 0.7,
+    "confidence": {
+      "regime": "high",
+      "best_mode": "medium"
+    },
+    "notes": [
+      "Threshold 0.70 is a runtime placeholder for future adaptive control."
+    ],
+    "source": {
+      "csv": "/Users/leanrafo/Desktop/sapc_cohort_exploratory_49.csv",
+      "generated_at": "2026-04-22T17:00:39+00:00"
+    }
+  },
+  {
+    "subject": "sub-33",
+    "paralysis_side": "right",
+    "regime": "Mixed",
+    "best_mode": "SAPC",
+    "best_band": "beta",
+    "weights": {
+      "imagery": 0.5,
+      "post": 0.5
+    },
+    "threshold": 0.7,
+    "confidence": {
+      "regime": "low",
+      "best_mode": "high"
+    },
+    "notes": [
+      "Threshold 0.70 is a runtime placeholder for future adaptive control."
+    ],
+    "source": {
+      "csv": "/Users/leanrafo/Desktop/sapc_cohort_exploratory_49.csv",
+      "generated_at": "2026-04-22T17:00:39+00:00"
+    }
+  },
+  {
+    "subject": "sub-34",
+    "paralysis_side": "left",
+    "regime": "ERS-like",
+    "best_mode": "None",
+    "best_band": "unknown",
+    "weights": {
+      "imagery": 0.2,
+      "post": 0.8
+    },
+    "threshold": 0.7,
+    "confidence": {
+      "regime": "high",
+      "best_mode": "low"
+    },
+    "notes": [
+      "No mode exceeded informative separation threshold.",
+      "No clear dominant band identified.",
+      "Threshold 0.70 is a runtime placeholder for future adaptive control."
+    ],
+    "source": {
+      "csv": "/Users/leanrafo/Desktop/sapc_cohort_exploratory_49.csv",
+      "generated_at": "2026-04-22T17:00:39+00:00"
+    }
+  },
+  {
+    "subject": "sub-35",
+    "paralysis_side": "left",
+    "regime": "Mixed",
+    "best_mode": "SAPC",
+    "best_band": "mu",
+    "weights": {
+      "imagery": 0.0,
+      "post": 1.0
+    },
+    "threshold": 0.7,
+    "confidence": {
+      "regime": "high",
+      "best_mode": "medium"
+    },
+    "notes": [
+      "Threshold 0.70 is a runtime placeholder for future adaptive control."
+    ],
+    "source": {
+      "csv": "/Users/leanrafo/Desktop/sapc_cohort_exploratory_49.csv",
+      "generated_at": "2026-04-22T17:00:39+00:00"
+    }
+  },
+  {
+    "subject": "sub-36",
+    "paralysis_side": "left",
+    "regime": "ERS-like",
+    "best_mode": "CZ",
+    "best_band": "mu",
+    "weights": {
+      "imagery": 0.2,
+      "post": 0.8
+    },
+    "threshold": 0.7,
+    "confidence": {
+      "regime": "high",
+      "best_mode": "medium"
+    },
+    "notes": [
+      "Threshold 0.70 is a runtime placeholder for future adaptive control."
+    ],
+    "source": {
+      "csv": "/Users/leanrafo/Desktop/sapc_cohort_exploratory_49.csv",
+      "generated_at": "2026-04-22T17:00:39+00:00"
+    }
+  },
+  {
+    "subject": "sub-37",
+    "paralysis_side": "left",
+    "regime": "ERS-like",
+    "best_mode": "None",
+    "best_band": "unknown",
+    "weights": {
+      "imagery": 0.2,
+      "post": 0.8
+    },
+    "threshold": 0.7,
+    "confidence": {
+      "regime": "high",
+      "best_mode": "low"
+    },
+    "notes": [
+      "No mode exceeded informative separation threshold.",
+      "No clear dominant band identified.",
+      "Threshold 0.70 is a runtime placeholder for future adaptive control."
+    ],
+    "source": {
+      "csv": "/Users/leanrafo/Desktop/sapc_cohort_exploratory_49.csv",
+      "generated_at": "2026-04-22T17:00:39+00:00"
+    }
+  },
+  {
+    "subject": "sub-38",
+    "paralysis_side": "right",
+    "regime": "ERS-like",
+    "best_mode": "None",
+    "best_band": "unknown",
+    "weights": {
+      "imagery": 0.2,
+      "post": 0.8
+    },
+    "threshold": 0.7,
+    "confidence": {
+      "regime": "high",
+      "best_mode": "low"
+    },
+    "notes": [
+      "No mode exceeded informative separation threshold.",
+      "No clear dominant band identified.",
+      "Threshold 0.70 is a runtime placeholder for future adaptive control."
+    ],
+    "source": {
+      "csv": "/Users/leanrafo/Desktop/sapc_cohort_exploratory_49.csv",
+      "generated_at": "2026-04-22T17:00:39+00:00"
+    }
+  },
+  {
+    "subject": "sub-39",
+    "paralysis_side": "right",
+    "regime": "Mixed",
+    "best_mode": "CZ",
+    "best_band": "beta",
+    "weights": {
+      "imagery": 0.5,
+      "post": 0.5
+    },
+    "threshold": 0.7,
+    "confidence": {
+      "regime": "low",
+      "best_mode": "low"
+    },
+    "notes": [
+      "Threshold 0.70 is a runtime placeholder for future adaptive control."
+    ],
+    "source": {
+      "csv": "/Users/leanrafo/Desktop/sapc_cohort_exploratory_49.csv",
+      "generated_at": "2026-04-22T17:00:39+00:00"
+    }
+  },
+  {
+    "subject": "sub-40",
+    "paralysis_side": "left",
+    "regime": "ERS-like",
+    "best_mode": "SAPC",
+    "best_band": "mu",
+    "weights": {
+      "imagery": 0.2,
+      "post": 0.8
+    },
+    "threshold": 0.7,
+    "confidence": {
+      "regime": "high",
+      "best_mode": "high"
+    },
+    "notes": [
+      "Threshold 0.70 is a runtime placeholder for future adaptive control."
+    ],
+    "source": {
+      "csv": "/Users/leanrafo/Desktop/sapc_cohort_exploratory_49.csv",
+      "generated_at": "2026-04-22T17:00:39+00:00"
+    }
+  },
+  {
+    "subject": "sub-41",
+    "paralysis_side": "right",
+    "regime": "Mixed",
+    "best_mode": "SAPC",
+    "best_band": "beta",
+    "weights": {
+      "imagery": 0.25,
+      "post": 0.75
+    },
+    "threshold": 0.7,
+    "confidence": {
+      "regime": "medium",
+      "best_mode": "medium"
+    },
+    "notes": [
+      "Threshold 0.70 is a runtime placeholder for future adaptive control."
+    ],
+    "source": {
+      "csv": "/Users/leanrafo/Desktop/sapc_cohort_exploratory_49.csv",
+      "generated_at": "2026-04-22T17:00:39+00:00"
+    }
+  },
+  {
+    "subject": "sub-42",
+    "paralysis_side": "right",
+    "regime": "Mixed",
+    "best_mode": "SAPC",
+    "best_band": "beta",
+    "weights": {
+      "imagery": 0.333,
+      "post": 0.667
+    },
+    "threshold": 0.7,
+    "confidence": {
+      "regime": "medium",
+      "best_mode": "high"
+    },
+    "notes": [
+      "Threshold 0.70 is a runtime placeholder for future adaptive control."
+    ],
+    "source": {
+      "csv": "/Users/leanrafo/Desktop/sapc_cohort_exploratory_49.csv",
+      "generated_at": "2026-04-22T17:00:39+00:00"
+    }
+  },
+  {
+    "subject": "sub-43",
+    "paralysis_side": "left",
+    "regime": "Mixed",
+    "best_mode": "CZ",
+    "best_band": "mu",
+    "weights": {
+      "imagery": 0.0,
+      "post": 1.0
+    },
+    "threshold": 0.7,
+    "confidence": {
+      "regime": "high",
+      "best_mode": "medium"
+    },
+    "notes": [
+      "Threshold 0.70 is a runtime placeholder for future adaptive control."
+    ],
+    "source": {
+      "csv": "/Users/leanrafo/Desktop/sapc_cohort_exploratory_49.csv",
+      "generated_at": "2026-04-22T17:00:39+00:00"
+    }
+  },
+  {
+    "subject": "sub-44",
+    "paralysis_side": "left",
+    "regime": "Mixed",
+    "best_mode": "CZ",
+    "best_band": "mu",
+    "weights": {
+      "imagery": 0.333,
+      "post": 0.667
+    },
+    "threshold": 0.7,
+    "confidence": {
+      "regime": "medium",
+      "best_mode": "medium"
+    },
+    "notes": [
+      "Threshold 0.70 is a runtime placeholder for future adaptive control."
+    ],
+    "source": {
+      "csv": "/Users/leanrafo/Desktop/sapc_cohort_exploratory_49.csv",
+      "generated_at": "2026-04-22T17:00:39+00:00"
+    }
+  },
+  {
+    "subject": "sub-45",
+    "paralysis_side": "right",
+    "regime": "ERS-like",
+    "best_mode": "None",
+    "best_band": "unknown",
+    "weights": {
+      "imagery": 0.2,
+      "post": 0.8
+    },
+    "threshold": 0.7,
+    "confidence": {
+      "regime": "high",
+      "best_mode": "low"
+    },
+    "notes": [
+      "No mode exceeded informative separation threshold.",
+      "No clear dominant band identified.",
+      "Threshold 0.70 is a runtime placeholder for future adaptive control."
+    ],
+    "source": {
+      "csv": "/Users/leanrafo/Desktop/sapc_cohort_exploratory_49.csv",
+      "generated_at": "2026-04-22T17:00:39+00:00"
+    }
+  },
+  {
+    "subject": "sub-46",
+    "paralysis_side": "right",
+    "regime": "Mixed",
+    "best_mode": "SAPC",
+    "best_band": "beta",
+    "weights": {
+      "imagery": 0.4,
+      "post": 0.6
+    },
+    "threshold": 0.7,
+    "confidence": {
+      "regime": "medium",
+      "best_mode": "low"
+    },
+    "notes": [
+      "Threshold 0.70 is a runtime placeholder for future adaptive control."
+    ],
+    "source": {
+      "csv": "/Users/leanrafo/Desktop/sapc_cohort_exploratory_49.csv",
+      "generated_at": "2026-04-22T17:00:39+00:00"
+    }
+  },
+  {
+    "subject": "sub-47",
+    "paralysis_side": "left",
+    "regime": "Mixed",
+    "best_mode": "SAPC",
+    "best_band": "beta",
+    "weights": {
+      "imagery": 0.333,
+      "post": 0.667
+    },
+    "threshold": 0.7,
+    "confidence": {
+      "regime": "medium",
+      "best_mode": "high"
+    },
+    "notes": [
+      "Threshold 0.70 is a runtime placeholder for future adaptive control."
+    ],
+    "source": {
+      "csv": "/Users/leanrafo/Desktop/sapc_cohort_exploratory_49.csv",
+      "generated_at": "2026-04-22T17:00:39+00:00"
+    }
+  },
+  {
+    "subject": "sub-48",
+    "paralysis_side": "left",
+    "regime": "ERS-like",
+    "best_mode": "CZ",
+    "best_band": "mu",
+    "weights": {
+      "imagery": 0.2,
+      "post": 0.8
+    },
+    "threshold": 0.7,
+    "confidence": {
+      "regime": "high",
+      "best_mode": "medium"
+    },
+    "notes": [
+      "Threshold 0.70 is a runtime placeholder for future adaptive control."
+    ],
+    "source": {
+      "csv": "/Users/leanrafo/Desktop/sapc_cohort_exploratory_49.csv",
+      "generated_at": "2026-04-22T17:00:39+00:00"
+    }
+  },
+  {
+    "subject": "sub-50",
+    "paralysis_side": "left",
+    "regime": "Mixed",
+    "best_mode": "SAPC",
+    "best_band": "beta",
+    "weights": {
+      "imagery": 0.333,
+      "post": 0.667
+    },
+    "threshold": 0.7,
+    "confidence": {
+      "regime": "medium",
+      "best_mode": "high"
+    },
+    "notes": [
+      "Threshold 0.70 is a runtime placeholder for future adaptive control."
+    ],
+    "source": {
+      "csv": "/Users/leanrafo/Desktop/sapc_cohort_exploratory_49.csv",
+      "generated_at": "2026-04-22T17:00:39+00:00"
+    }
+  }
+]
